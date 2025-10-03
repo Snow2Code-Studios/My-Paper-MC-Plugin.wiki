@@ -2,4 +2,4 @@ i dunno
 
 
 Content:
-[text]https://github.com/Snow2Code-Studios/My-Paper-MC-Plugin/wiki/Adding-new-recipe(url)Test
+<https://github.com/Snow2Code-Studios/My-Paper-MC-Plugin/wiki/Adding-new-recipe>
